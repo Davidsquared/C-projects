@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="Workspaces2" Database="" Version="10000">
+  <Project Name="Project1" Path="Project1/Project1.project" Active="No"/>
+  <Project Name="Project2" Path="Project2/Project2.project" Active="No"/>
+  <Project Name="OurFirstProject" Path="OurFirstProject/OurFirstProject.project" Active="No"/>
+  <Project Name="OurFirstOriginalProgram" Path="OurFirstOriginalProgram/OurFirstOriginalProgram.project" Active="No"/>
+  <Project Name="myFirstExercise" Path="myFirstExercise/myFirstExercise.project" Active="No"/>
+  <Project Name="ClassExampleOfScanf" Path="ClassExampleOfScanf/ClassExampleOfScanf.project" Active="No"/>
+  <Project Name="ChallengeOnEnum" Path="ChallengeOnEnum/ChallengeOnEnum.project" Active="Yes"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="Project1" ConfigName="Debug"/>
+      <Project Name="Project2" ConfigName="Debug"/>
+      <Project Name="OurFirstProject" ConfigName="Debug"/>
+      <Project Name="OurFirstOriginalProgram" ConfigName="Debug"/>
+      <Project Name="myFirstExercise" ConfigName="Debug"/>
+      <Project Name="ClassExampleOfScanf" ConfigName="Debug"/>
+      <Project Name="ChallengeOnEnum" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="Project1" ConfigName="Release"/>
+      <Project Name="Project2" ConfigName="Release"/>
+      <Project Name="OurFirstProject" ConfigName="Release"/>
+      <Project Name="OurFirstOriginalProgram" ConfigName="Release"/>
+      <Project Name="myFirstExercise" ConfigName="Release"/>
+      <Project Name="ClassExampleOfScanf" ConfigName="Release"/>
+      <Project Name="ChallengeOnEnum" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>

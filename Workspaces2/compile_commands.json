@@ -1,0 +1,33 @@
+[{
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\AreaAndPerimeterForRectangles\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\AreaAndPerimeterForRectangles",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\AreaAndPerimeterForRectangles\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\AreaAndPerimeterForRectangles\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\ChallengeOnEnum\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\ChallengeOnEnum",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\ChallengeOnEnum\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\ChallengeOnEnum\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\ClassExampleOfScanf\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\ClassExampleOfScanf",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\ClassExampleOfScanf\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\ClassExampleOfScanf\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\Project2\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\Project2",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\Project2\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\Project2\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\myFirstExercise\\test.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\myFirstExercise",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\myFirstExercise\\test.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\myFirstExercise\\test.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\Project1\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\Project1",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\Project1\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\Project1\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstOriginalProgram\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstOriginalProgram",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstOriginalProgram\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstOriginalProgram\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }, {
+  "file": "C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstProject\\main.c",
+  "directory": "C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstProject",
+  "command": "C:/cygwin64/bin/gcc.exe -c C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstProject\\main.c -o C:\\Users\\David\\Workspaces\\Workspaces2\\OurFirstProject\\main.c.o  -DNDEBUG -I. -I.  -O2  -Wall"
+ }]
